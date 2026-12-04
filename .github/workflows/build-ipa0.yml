@@ -1,4 +1,4 @@
-name: Build & Draft IPA Vitrine
+name: Build & Draft IPA Release
 
 on:
   workflow_dispatch:
